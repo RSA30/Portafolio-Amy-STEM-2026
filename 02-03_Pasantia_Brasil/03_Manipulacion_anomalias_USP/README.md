@@ -1,7 +1,9 @@
 # Manipulación con detección de anomalías: Spot y Franka (CRob-USP)
 
 > Los datos marcados como **[PENDIENTE: …]** faltan por confirmar.
+> 
 > **Confidencialidad:** por los protocolos de confidencialidad y propiedad intelectual del Grupo de Robótica Móvil de la USP, los resultados no se pueden presentar completos. Esta carpeta solo incluye la parte que la participante puede mostrar.
+> 
 > **Trabajo en proceso:** el código incluido es la etapa inicial (*legacy*) del pipeline. El entrenamiento en Isaac Lab y la detección de anomalías siguen en desarrollo.
 
 ## De qué trata
