@@ -1,7 +1,5 @@
 # Manipulación con detección de anomalías: Spot y Franka (CRob-USP)
-
-> Los datos marcados como **[PENDIENTE: …]** faltan por confirmar.
-> 
+ 
 > **Confidencialidad:** por los protocolos de confidencialidad y propiedad intelectual del Grupo de Robótica Móvil de la USP, los resultados no se pueden presentar completos. Esta carpeta solo incluye la parte que la participante puede mostrar.
 > 
 > **Trabajo en proceso:** el código incluido es la etapa inicial (*legacy*) del pipeline. El entrenamiento en Isaac Lab y la detección de anomalías siguen en desarrollo.
@@ -72,17 +70,24 @@ Las poses se guardan en `data/waypoints/<válvula>/<pose>.json`.
 ## Detalles por resolver (el código está en proceso)
 - **Formato de las poses:** `approach.json` y `contact.json` usan el formato anterior (`joint_names` + `positions`). `play_waypoints.py` espera el formato nuevo (`arm_joints`) en `data/waypoints/<válvula>/A.json`, `B.json`, `C.json`. Para reproducirlas hay que volver a grabarlas con `capture_waypoint.py` o convertirlas.
 - **Pose C:** `trajectory.yaml` usa la pose C (giro), pero todavía no está grabada.
-- **Créditos:** los scripts siguen el formato de "Ana". **[PENDIENTE: nombre completo y rol de Ana]**
-
+- **Créditos:** los scripts siguen el formato de poses y trayectorias de Ana Luiza Varela.
+  
 ## Origen y participantes
 - **Pasantía:** Prácticas Profesionales II de la UDLAP, en el Grupo de Robótica Móvil de la Escola de Engenharia de São Carlos (USP, Brasil), de junio a diciembre de 2026.
 - **Sin competencia asociada.**
 
 | Integrante | Rol |
 |---|---|
-| Amy Marianee Ramírez Sánchez (ID 185406) | Pasante de investigación |
+| Amy Marianee Ramírez Sánchez | Pasante de investigación |
 | Ricardo Viela de Godoy | Tutor en la USP |
 | Ana Luiza Varela | Autora del formato de poses y trayectorias en el que se basan los scripts |
 
-## Créditos
-Proyecto colaborativo liderado por el Grupo de Robótica Móvil de la EESC-USP en proceso. Mi participación fue parte de la pasantía en ese grupo, bajo la tutoría de Ricardo V. de Godoy.
+## Licencia y créditos
+Este trabajo se realizó durante mi pasantía en el **Grupo de Robótica Móvil (LabRoM)** de la **Escola de Engenharia de São Carlos, Universidade de São Paulo (EESC-USP)**, Brasil.
+
+- **Tutor en la USP:** Ricardo V. de Godoy
+- **Formato de poses y trayectorias:** Ana Luiza Varela
+- **Robots y equipo del laboratorio:** Boston Dynamics Spot, ANYmal, Franka Research 3 y LeRobot SO-101
+- **Mentoras en la UDLAP:** Dra. Zobeida Guzmán 
+
+El código, los datos y las imágenes de esta carpeta pertenecen al Grupo de Robótica Móvil de la EESC-USP y se comparten solo con fines académicos y de evaluación. 
