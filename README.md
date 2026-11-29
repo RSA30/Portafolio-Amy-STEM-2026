@@ -30,8 +30,8 @@ Los proyectos 02 y 03 están juntos en `02-03_Pasantia_Brasil/` porque los dos s
 | Proyecto | Video | Duración |
 |---|---|---|
 | 01 Katarina | [Video del robot (Drive)](https://drive.google.com/file/d/1UXVQETHQqKODNeZ-JbNhuuXwzH9gtkYi/view?usp=sharing) | 2:59 |
-| 02 y 03 Pasantía en Brasil (HiveBoard, Spot y Franka) | [`Demo_Amy.mp4`](02-03_Pasantia_Brasil/presentacion/Demo_Amy.mp4) | 3:18 |
+| 02 y 03 Pasantía en Brasil (HiveBoard, Spot y Franka) | [Video de la pasantía](02-03_Pasantia_Brasil/presentacion/Demo_Amy.mp4) | 3:18 |
 | 04 ATLANI | Sin video | — |
-| 05 Academia de Desarrolladores Jr | [`Academia_Desarrolladores_Jr_demo_v3.mp4`](05_Clases_Swift_ninos/presentacion/Academia_Desarrolladores_Jr_demo_v3.mp4) | 1:33 |
+| 05 Academia de Desarrolladores Jr | [Video de la Academia](05_Clases_Swift_ninos/presentacion/Academia_Desarrolladores_Jr_demo_v3.mp4) | 1:33 |
 
 El video de Katarina está en Drive porque pesa más de lo que acepta GitHub (100 MB por archivo). Las imágenes de los niños en el video de la Academia se tomaron con permiso de sus padres.
