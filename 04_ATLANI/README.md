@@ -1,7 +1,5 @@
 # ATLANI: "Water that flows with you"
 
-> Los datos marcados como **[PENDIENTE: …]** faltan por confirmar.
-
 ## De qué trata
 ATLANI es una bomba de agua manual y portátil con tanque integrado:
 
