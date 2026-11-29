@@ -18,7 +18,7 @@ Título: *HiveBoard: An Open, Modular, 3D-Printed Benchmark of Industrial Mechan
 ## Evento y premio
 - Evento: IARL 2026, *1st International Workshop on Industrial Applications of Robot Learning*, dentro de IEEE/RSJ IROS 2026. Fue el 27 de septiembre de 2026 en Pittsburgh, PA (EE. UU.).
 - Premio: Best Poster Presentation Award, votado por el comité organizador del workshop.
-- Certificado: `presentacion/Certificado_Best_Poster_IARL2026.png` ([original en Drive](https://drive.google.com/file/d/1zbhCVdVmx7mrFm6tEE5kYQ4g-DKSOfoG/view?usp=drive_link)).
+- Certificado: [ver certificado (Drive)](https://drive.google.com/file/d/1zbhCVdVmx7mrFm6tEE5kYQ4g-DKSOfoG/view?usp=drive_link).
 - Artículo del workshop: https://aistairc.github.io/IROS2026-workshop/assets/pdf/papers/21.pdf
 
 ## Mi participación
@@ -54,6 +54,9 @@ Los demás repositorios (Isaac Lab, ManiSkill, DataHive y la configuración del 
 2. Armar el tablero y revisar que cada mecanismo se mueva libremente.
 3. Leer el protocolo de evaluación.
 4. Registrar 5 pruebas por cada una de las 13 condiciones (65 en total) con el Evaluation Runner o con las plantillas CSV/XLSX.
+
+## Créditos
+HiveBoard es un proyecto colaborativo liderado por el Grupo de Robótica Móvil de la EESC-USP, con 8 instituciones de 7 países (ver la lista de autores). Mi participación fue parte de la pasantía en ese grupo, bajo la tutoría de Ricardo V. de Godoy.
 
 ## Licencia
 GitHub indica licencia MIT, pero el README dice que el proyecto es para investigación, educación y prototipos.
