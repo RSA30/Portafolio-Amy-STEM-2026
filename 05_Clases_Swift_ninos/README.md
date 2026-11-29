@@ -1,7 +1,5 @@
 # Academia de Desarrolladores Jr: programación en Swift para niños de primaria
 
-> Los datos marcados como **[PENDIENTE: …]** faltan por confirmar.
-
 ## De qué trata
 Clases semanales para que niños de 4.º, 5.º y 6.º de primaria aprendan a programar en Swift, el lenguaje de Apple. Se trabajó con iPads, Apple Pencil, Macs y Swift Playgrounds.
 
