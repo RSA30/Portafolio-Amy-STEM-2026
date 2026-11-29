@@ -1,0 +1,26 @@
+{
+  "name": "approach",
+  "timestamp": "2026-08-18T12:38:07.622898",
+  "joint_names": [
+    "panda_joint1",
+    "panda_joint2",
+    "panda_joint3",
+    "panda_joint4",
+    "panda_joint5",
+    "panda_joint6",
+    "panda_joint7",
+    "panda_finger_joint1",
+    "panda_finger_joint2"
+  ],
+  "positions": [
+    0.012,
+    -0.5686,
+    0.0,
+    -2.8105,
+    0.0,
+    3.0367,
+    0.741,
+    0.0,
+    0.0
+  ]
+}

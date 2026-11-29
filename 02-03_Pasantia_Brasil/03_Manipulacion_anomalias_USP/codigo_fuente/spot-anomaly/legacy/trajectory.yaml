@@ -1,0 +1,30 @@
+# Secuencia de la tarea de la válvula, al estilo del trajectory.yaml de Ana.
+# Adáptala a las poses que vayas grabando (A, B, C, ...).
+#
+# Lógica típica:
+#   A = aproximación (encima del volante, pinza abierta)
+#   B = contacto (mano sobre el volante)
+#   -> cerrar pinza (agarra el volante)
+#   C = giro (muñeca girada, volante girado)
+#   -> abrir pinza (suelta)
+#   D = retirada (se aleja)
+
+sequence:
+  - action: move
+    pose: A
+    duration_sec: 3.0
+  - action: move
+    pose: B
+    duration_sec: 3.0
+  - action: close_gripper
+  - action: sleep
+    duration_sec: 1.0
+  - action: move
+    pose: C
+    duration_sec: 3.0
+  - action: open_gripper
+  - action: sleep
+    duration_sec: 1.0
+  - action: move
+    pose: A
+    duration_sec: 3.0

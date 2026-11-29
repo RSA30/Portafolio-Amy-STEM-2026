@@ -1,0 +1,4 @@
+# Dependencias de spot-anomaly/legacy
+# ROS 2 Humble (rclpy, sensor_msgs) se instala con ROS, no con pip.
+# Isaac Sim 6.0.1 y el puente de ROS 2 (IsaacSim-ros_workspaces, tag IsaacSim-6.0.1): ver spot-anomaly/env/VERSIONS.md
+PyYAML
