@@ -1,7 +1,5 @@
 # Katarina: robot limpiador de playa
 
-> Los datos marcados como **[PENDIENTE: …]** faltan por confirmar.
-
 ## De qué trata
 Katarina es un robot limpiador de playa que recolecta latas. Tiene tres partes:
 
